@@ -33,6 +33,19 @@ I enjoy turning research ideas into deployable applications by following clean a
 
 ---
 
+# Certifications
+
+- ***[AWS Certified Developer - Associate](https://drive.google.com/file/d/17u2VwjN15Tzi1mhYlTDigp9qFihTmkWy/view)***  
+  *Amazon Web Services (AWS) | December 2026*
+
+- ***[Microsoft Certified: Azure AI Fundamentals (AI-900)](https://drive.google.com/file/d/1zFtEYZlR1LNzmw4lCw-DKC_6cQHCMtw5/view)***  
+  *Microsoft | April 2026*
+
+- ***[VAC2414 - IoT in Healthcare: Applications and Hands-on Practice (IoT-AP)](https://drive.google.com/file/d/1EbO_7c5gJO9LShFRdXTbKRyQXax0_Zvk/view)***  
+  *Vellore Institute of Technology | Value Added Program | Jan - Mar 2026*
+
+---
+
 # Technical Skills
 
 ### Languages
